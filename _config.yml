@@ -1,0 +1,11 @@
+title: findings
+description: Things I looked into properly and wrote down, with sources. By Arvind Raju Tadi.
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-relative-links
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+  - jekyll-seo-tag
+relative_links:
+  enabled: true
+  collections: false
